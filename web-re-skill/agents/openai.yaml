@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Reverse Engineering"
+  short_description: "Web RE: environment restoration, wasm, VMP, video decrypt, playback alignment"
+  default_prompt: "Use $web-re-skill for browser-first web reverse engineering, including environment restoration (补环境), wasm analysis, VMP handling, video decrypt chain analysis, and browser playback alignment."
