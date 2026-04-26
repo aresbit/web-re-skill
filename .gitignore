@@ -1,0 +1,6 @@
+.learnings/
+.self_improving_experience.json
+.self_improving_performance.json
+__pycache__/
+*.pyc
+.env
